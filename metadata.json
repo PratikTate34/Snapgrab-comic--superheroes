@@ -1,0 +1,5 @@
+{
+  "name": "IT Superhero Comic Creator",
+  "description": "Transform your photo into a high-resolution corporate IT superhero comic book illustration.",
+  "requestFramePermissions": ["camera"]
+}
